@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo List Web Application</title>
+
+    <!-- CSS External File -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- Header Content -->
+      <header>
+        <h1>Todo List</h1>
+      </header>
+
+      <!-- Main Content -->
+      <main>
+        <!-- Form Section -->
+        <section>
+          <form>
+            <!-- Todo Input -->
+            <input type="text" id="todo-input" placeholder="Enter a new todo item" />
+
+            <!-- Date Input -->
+            <input type="date" id="todo-date" placeholder="Enter due date" />
+          </form>
+
+          <!-- Add Button -->
+          <button class="tambah-btn" onclick="addTodo();" type="button">+</button>
+        </section>
+
+        <!-- Action Section -->
+        <section>
+          <!-- Clear All Button -->
+          <button class="delete-btn" onclick="resetTodos();">Delete All</button>
+
+          <!-- Filter Options -->
+          <button class="filter-btn" onclick="filterTodos()">Filter by Date</button>
+        </section>
+
+        <!-- Todo List Section -->
+        <section class="pt-2">
+          <header>
+            <h2>List of Todos</h2>
+          </header>
+
+          <ul id="todo-list">
+            <!-- Todo items will be dynamically added here -->
+            <li>No todos available</li>
+          </ul>
+        </section>
+      </main>
+    </div>
+    <!-- Javascript External -->
+    <script src="js/script.js"></script>
+  </body>
+  <!-- Footer Content -->
+  <footer class="pt-2">
+    <p>&copy; 2025 Todo List App. All rights reserved.</p>
+  </footer>
+</html>

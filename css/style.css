@@ -1,0 +1,45 @@
+body {
+  font: 16px/28px arial, sans-serif;
+  background-color: #eaeaea;
+  color: #333;
+  justify-items: center;
+  align-content: center;
+  height: 100vh;
+  border: 0.5px;
+}
+.container {
+  width: 30%;
+  border: 1px solid black;
+  align-content: center;
+  justify-items: center;
+  background-color: #fff;
+  position: relative;
+  padding-right: 30px;
+  border-radius: 10px;
+}
+.tambah-btn {
+  position: absolute;
+  top: 75px;
+  height: 40px;
+  width: 40px;
+  right: 20px;
+  background-color: green;
+  border-radius: 8px;
+}
+input {
+  margin-bottom: 10px;
+  height: 40px;
+}
+.delete-btn {
+  height: 35px;
+  background-color: red;
+  border-radius: 8px;
+}
+.filter-btn {
+  height: 35px;
+  background-color: lightblue;
+  border-radius: 8px;
+}
+h2 {
+  border: 0.5px solid rgba(133, 124, 133, 0.667);
+}
